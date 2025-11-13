@@ -19,6 +19,7 @@ bixbench_results/
 .python-version
 .env
 .venv
+.venv-*
 
 # Installer logs
 pip-log.txt
